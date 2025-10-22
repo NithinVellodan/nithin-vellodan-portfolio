@@ -50,8 +50,8 @@ const Hero: React.FC = () => {
           </div>
           <div className="hero-image">
             <div className="profile-image-container">
-              <img
-                src="/src/assets/nithin-profile.jpeg"
+              <img 
+                src="./assets/nithin-profile.jpeg" 
                 alt="Nithin Vellodan - React Native Developer"
                 className="profile-image"
               />
